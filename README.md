@@ -1,2 +1,2 @@
-# I am learning git in a branch
+# I am learning git on main.
 This line was added in the readme-edits branch
